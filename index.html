@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>FBK Marketing | Premium Adhesive & Natural Resin Solutions</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fefcf5;
+      color: #2d2a24;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: #ffffff;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.03), 0 1px 0 #eae6df;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(2px);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 18px 0;
+      gap: 20px;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      background: linear-gradient(135deg, #2c5f2d, #8b5a2b);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .logo .sub-brand {
+      font-size: 0.75rem;
+      color: #7a6a5c;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #3a2c28;
+      transition: 0.2s;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: #8b5a2b;
+      border-bottom: 2px solid #8b5a2b;
+      padding-bottom: 4px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background: #2c5f2d;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.25s;
+      border: none;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .btn-primary {
+      background: #8b5a2b;
+      box-shadow: 0 4px 10px rgba(139, 90, 43, 0.2);
+    }
+    .btn-primary:hover {
+      background: #6f4620;
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #8b5a2b;
+      color: #8b5a2b;
+    }
+    .btn-outline:hover {
+      background: #8b5a2b;
+      color: white;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(115deg, #fff9ef 0%, #fef7e8 100%);
+      padding: 70px 0 60px;
+    }
+    .hero-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 48px;
+    }
+    .hero-text {
+      flex: 1.2;
+    }
+    .hero-text h2 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: #2d2a24;
+    }
+    .hero-text .highlight {
+      color: #8b5a2b;
+      border-bottom: 3px solid #e2c7a3;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      color: #4a4138;
+      margin-bottom: 28px;
+    }
+    .hero-image {
+      flex: 0.9;
+      text-align: center;
+    }
+    .hero-image i {
+      font-size: 10rem;
+      color: #c28a40;
+      opacity: 0.9;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid #eee7dd;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 48px;
+      color: #2d2a24;
+    }
+    .section-title span {
+      color: #8b5a2b;
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+    .product-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px 24px;
+      text-align: center;
+      width: 220px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+      transition: 0.2s;
+      border: 1px solid #efe2d0;
+    }
+    .product-card i {
+      font-size: 2.8rem;
+      color: #8b5a2b;
+      margin-bottom: 16px;
+    }
+    .product-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+    .product-card p {
+      font-size: 0.85rem;
+      color: #6b5a4a;
+    }
+
+    /* Contact card (on home) */
+    .contact-card {
+      background: white;
+      border-radius: 32px;
+      padding: 36px;
+      box-shadow: 0 20px 35px -10px rgba(0,0,0,0.05);
+      margin: 20px 0;
+      border: 1px solid #f0e5d8;
+    }
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      justify-content: space-between;
+      margin-top: 28px;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background: #fef9f0;
+      padding: 16px 24px;
+      border-radius: 60px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .info-item i {
+      font-size: 1.8rem;
+      color: #8b5a2b;
+    }
+    .info-item div strong {
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    /* Page Card (Privacy, Terms, Contact) */
+    .page-card {
+      background: white;
+      border-radius: 32px;
+      padding: 48px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.04);
+      border: 1px solid #ede3d6;
+      margin: 40px 0;
+    }
+    .page-card h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #2c5f2d;
+      border-left: 6px solid #8b5a2b;
+      padding-left: 24px;
+    }
+    .page-card h3 {
+      margin: 28px 0 12px;
+      color: #5e3e1f;
+    }
+    .page-card p, .page-card li {
+      color: #3e3a34;
+      margin-bottom: 12px;
+      line-height: 1.6;
+    }
+    .page-card ul {
+      margin-left: 28px;
+      margin-bottom: 20px;
+    }
+
+    /* Contact Page Form */
+    .contact-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      margin-top: 20px;
+    }
+    .contact-details, .contact-form {
+      flex: 1;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 28px;
+      border: 1px solid #ddd2c2;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fffefb;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #8b5a2b;
+      box-shadow: 0 0 0 3px rgba(139,90,43,0.1);
+    }
+    button[type="submit"] {
+      background: #2c5f2d;
+      border: none;
+      padding: 12px 32px;
+      border-radius: 40px;
+      color: white;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    button[type="submit"]:hover {
+      background: #1e451f;
+    }
+    .alert-msg {
+      margin-top: 18px;
+      padding: 12px;
+      border-radius: 40px;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #1f2a1b;
+      color: #ddd0be;
+      padding: 48px 0 28px;
+      margin-top: 20px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-logo h3 {
+      color: #f2e5d4;
+      font-size: 1.6rem;
+    }
+    .footer-links {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      color: #cbbca8;
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: white;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 28px;
+      border-top: 1px solid #3a4a2e;
+      font-size: 0.85rem;
+      color: #b7a988;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 20px;
+      }
+      .hero-text h2 {
+        font-size: 2rem;
+      }
+      .page-card {
+        padding: 28px;
+      }
+      .navbar {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>FBK Marketing</h1>
+        <div class="sub-brand">A sub-brand of Shree Ganesh Marketing</div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#" data-page="home" class="active">Home</a></li>
+        <li><a href="#" data-page="contact">Contact</a></li>
+        <li><a href="#" data-page="privacy">Privacy Policy</a></li>
+        <li><a href="#" data-page="terms">Terms & Conditions</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="app-root"></main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <h3>FBK Marketing</h3>
+        <p style="margin-top: 6px; font-size: 0.85rem;">by Shree Ganesh Marketing</p>
+        <p style="margin-top: 12px; max-width: 260px;">Premium adhesive solutions & natural resins</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" data-page="home">Home</a>
+        <a href="#" data-page="contact">Contact</a>
+        <a href="#" data-page="privacy">Privacy</a>
+        <a href="#" data-page="terms">Terms</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 FBK Marketing, Powered by Shree Ganesh Marketing – All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // === BUSINESS DETAILS ===
+  const BUSINESS = "FBK Marketing";
+  const PARENT = "Shree Ganesh Marketing";
+  const PHONE = "9977744427";
+  const EMAIL = "ishuishwar@gmail.com";
+  const OWNER_NAME = "Ishwar (Proprietor)";
+  const FULL_COPYRIGHT = "© 2026 FBK Marketing, Powered by Shree Ganesh Marketing – All Rights Reserved.";
+
+  // Description content
+  const FULL_DESCRIPTION = `FBK Marketing, a sub-brand of Shree Ganesh Marketing, is a trusted supplier of high-quality adhesive solutions and natural resin products. We specialize in offering a wide range of products suitable for use as glues and adhesives, carefully packaged for retail and industrial applications.
+
+Our product portfolio includes adhesives for various uses, along with natural materials such as lac, shellac, natural gums, resins, gum-resins, and oleoresins (including balsams). All our products are sourced and delivered with a focus on quality, reliability, and customer satisfaction.
+
+At FBK Marketing, we are committed to providing dependable solutions that meet the diverse needs of our customers across different industries.`;
+
+  // Helper: set active nav link
+  function setActiveNav(pageId) {
+    document.querySelectorAll('.nav-links a, .footer-links a').forEach(link => {
+      const linkPage = link.getAttribute('data-page');
+      if (linkPage === pageId) link.classList.add('active');
+      else link.classList.remove('active');
+    });
+  }
+
+  // HOME PAGE
+  function renderHome() {
+    return `
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h2>Premium <span class="highlight">Adhesive Solutions</span> & Natural Resins</h2>
+              <p>${FULL_DESCRIPTION.substring(0, 280)}...</p>
+              <div class="btn-group" style="display: flex; gap: 16px; flex-wrap: wrap;">
+                <a href="#" class="btn btn-primary" data-page="contact">Get in Touch</a>
+                <a href="#" class="btn btn-outline" data-page="contact">Request a Quote</a>
+              </div>
+            </div>
+            <div class="hero-image">
+              <i class="fas fa-flask"></i>
+              <i class="fas fa-leaf" style="font-size: 4rem; margin-left: -30px; color: #6f9e3f;"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <div class="contact-card">
+            <h3 style="font-size: 1.7rem; margin-bottom: 6px;">📞 Connect with FBK Marketing</h3>
+            <p style="margin-bottom: 20px;">Your trusted partner for industrial adhesives, natural gums, lac, shellac, and oleoresins.</p>
+            <div class="info-grid">
+              <div class="info-item"><i class="fas fa-building"></i><div><strong>Parent Company</strong><span> ${PARENT}</span></div></div>
+              <div class="info-item"><i class="fas fa-user-tie"></i><div><strong>Contact Person</strong><span> ${OWNER_NAME}</span></div></div>
+              <div class="info-item"><i class="fas fa-phone-alt"></i><div><strong>Phone / WhatsApp</strong><span> ${PHONE}</span></div></div>
+              <div class="info-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><span> ${EMAIL}</span></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title">Our <span>Core Products</span></h2>
+          <div class="products-grid">
+            <div class="product-card"><i class="fas fa-tint"></i><h3>Adhesives</h3><p>Industrial & retail glue solutions</p></div>
+            <div class="product-card"><i class="fas fa-tree"></i><h3>Lac & Shellac</h3><p>Natural resin coatings</p></div>
+            <div class="product-card"><i class="fas fa-seedling"></i><h3>Natural Gums</h3><p>Arabic, karaya & more</p></div>
+            <div class="product-card"><i class="fas fa-mortar-pestle"></i><h3>Gum-Resins</h3><p>Oleoresins & balsams</p></div>
+          </div>
+          <div style="text-align: center; margin-top: 40px;">
+            <p style="max-width: 800px; margin: 0 auto; color: #5e5346;">✔ High-quality sourcing  ✔ Reliable supply chain  ✔ Custom packaging options</p>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  // PRIVACY POLICY
+  function renderPrivacy() {
+    return `
+      <div class="container">
+        <div class="page-card">
+          <h2>Privacy Policy</h2>
+          <p><strong>Last Updated:</strong> ${new Date().toLocaleDateString()}</p>
+          <p>At <strong>${BUSINESS}</strong> (a unit of ${PARENT}), we value your privacy. This policy explains how we collect, use, and protect your personal information when you interact with us via phone, email, or our website.</p>
+          <h3>1. Information We Collect</h3>
+          <p>We may collect your name, email (${EMAIL}), phone (${PHONE}), and any details you share through inquiries, orders, or contact forms. We also gather business information to serve you better.</p>
+          <h3>2. How We Use Your Data</h3>
+          <p>We use your information to respond to queries, process orders, provide quotes for adhesives & resins, and improve our services. We never sell or share your data with unrelated third parties.</p>
+          <h3>3. Data Security</h3>
+          <p>We implement reasonable security measures. However, we recommend you contact us directly via phone for sensitive information.</p>
+          <h3>4. Cookies & Tracking</h3>
+          <p>Our site uses basic cookies to enhance user experience. You may disable cookies in browser settings.</p>
+          <h3>5. Contact for Privacy Concerns</h3>
+          <p>If you have any questions, please reach out to ${EMAIL} or call ${PHONE}.</p>
+          <p>© ${new Date().getFullYear()} ${BUSINESS}. All rights reserved.</p>
+        </div>
+      </div>
+    `;
+  }
+
+  // TERMS & CONDITIONS
+  function renderTerms() {
+    return `
+      <div class="container">
+        <div class="page-card">
+          <h2>Terms & Conditions</h2>
+          <p><strong>Effective Date:</strong> ${new Date().toLocaleDateString()}</p>
+          <p>Welcome to ${BUSINESS} (powered by ${PARENT}). By accessing our services or contacting us, you agree to these Terms & Conditions.</p>
+          <h3>1. Products & Services</h3>
+          <p>We supply high-quality adhesives, natural resins, lac, shellac, natural gums, gum-resins, and oleoresins. Product specifications are shared upon inquiry. All orders are subject to stock availability.</p>
+          <h3>2. Pricing & Payments</h3>
+          <p>Quotes are valid for 15 days. Payments shall be made as per the agreed invoice. Prices are exclusive of applicable taxes (GST).</p>
+          <h3>3. Shipping & Delivery</h3>
+          <p>We aim to dispatch within 3-7 business days. Delivery timelines depend on location. Risk of loss passes to buyer upon dispatch.</p>
+          <h3>4. Returns & Claims</h3>
+          <p>For damaged or incorrect items, contact us within 48 hours of receipt. Custom orders are non-returnable unless defective.</p>
+          <h3>5. Limitation of Liability</h3>
+          <p>${BUSINESS} shall not be liable for indirect losses. Maximum liability is limited to the invoice value of the product.</p>
+          <h3>6. Governing Law</h3>
+          <p>These terms are governed by the laws of India. Disputes subject to local jurisdiction.</p>
+          <h3>7. Contact Information</h3>
+          <p>For any questions: Email ${EMAIL} | Phone ${PHONE}.</p>
+          <p><strong>${BUSINESS}</strong> — Quality adhesives & natural resins.</p>
+        </div>
+      </div>
+    `;
+  }
+
+  // CONTACT PAGE (with form)
+  function renderContact() {
+    return `
+      <div class="container">
+        <div class="page-card">
+          <h2>Contact Us</h2>
+          <div class="contact-flex">
+            <div class="contact-details">
+              <p style="font-size: 1.1rem; margin-bottom: 24px;">We'd love to hear from you! Reach out for product inquiries, bulk orders, or any assistance regarding adhesives, lac, shellac, and natural resins.</p>
+              <div class="info-item" style="background: #fef6ea; margin-bottom: 16px;"><i class="fas fa-industry"></i><div><strong>${BUSINESS}</strong><span> (Sub-brand of ${PARENT})</span></div></div>
+              <div class="info-item" style="background: #fef6ea; margin-bottom: 16px;"><i class="fas fa-user"></i><div><strong>Contact Person</strong><span> ${OWNER_NAME}</span></div></div>
+              <div class="info-item" style="background: #fef6ea; margin-bottom: 16px;"><i class="fas fa-phone-alt"></i><div><strong>Phone / WhatsApp</strong><span> ${PHONE}</span></div></div>
+              <div class="info-item" style="background: #fef6ea; margin-bottom: 16px;"><i class="fas fa-envelope"></i><div><strong>Email</strong><span> ${EMAIL}</span></div></div>
+              <div class="info-item" style="background: #fef6ea;"><i class="fas fa-clock"></i><div><strong>Business Hours</strong><span> Mon-Sat: 10:00 AM – 6:30 PM</span></div></div>
+              <p style="margin-top: 28px;"><i class="fas fa-leaf"></i> <em>Your reliable source for natural adhesives & resins</em></p>
+            </div>
+            <div class="contact-form">
+              <h3>Send us a message</h3>
+              <form id="contact-form-fbk">
+                <div class="form-group"><input type="text" id="cf-name" placeholder="Full Name *" required></div>
+                <div class="form-group"><input type="email" id="cf-email" placeholder="Email Address *" required></div>
+                <div class="form-group"><input type="tel" id="cf-phone" placeholder="Phone Number"></div>
+                <div class="form-group"><textarea rows="4" id="cf-message" placeholder="Tell us about your adhesive / resin requirements..."></textarea></div>
+                <button type="submit">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+                <div id="form-feedback-fbk" class="alert-msg"></div>
+              </form>
+              <p style="margin-top: 18px; font-size: 0.8rem;">* We'll respond within 24 hours. You can also call directly: ${PHONE}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // Router: load page dynamically
+  let currentPage = "home";
+
+  function loadPage(pageId) {
+    currentPage = pageId;
+    const appRoot = document.getElementById("app-root");
+    if (!appRoot) return;
+    let content = "";
+    if (pageId === "home") content = renderHome();
+    else if (pageId === "privacy") content = renderPrivacy();
+    else if (pageId === "terms") content = renderTerms();
+    else if (pageId === "contact") content = renderContact();
+    else content = renderHome();
+
+    appRoot.innerHTML = content;
+    setActiveNav(pageId);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+
+    // Attach contact form handler if contact page
+    if (pageId === "contact") {
+      const form = document.getElementById("contact-form-fbk");
+      if (form) {
+        form.addEventListener("submit", function(e) {
+          e.preventDefault();
+          const name = document.getElementById("cf-name")?.value || "";
+          const email = document.getElementById("cf-email")?.value || "";
+          const phoneVal = document.getElementById("cf-phone")?.value || "";
+          const msg = document.getElementById("cf-message")?.value || "";
+          const feedbackDiv = document.getElementById("form-feedback-fbk");
+          if (feedbackDiv) {
+            console.log(`FBK Inquiry: ${name} | ${email} | ${phoneVal} | ${msg}`);
+            feedbackDiv.style.display = "block";
+            feedbackDiv.innerHTML = `✅ Thank you, ${name}! Your message has been received. Our team (${BUSINESS}) will get back to you at ${email} or call ${PHONE} within 24 hours.`;
+            feedbackDiv.style.background = "#eaf7e6";
+            feedbackDiv.style.color = "#2d5a2c";
+            form.reset();
+            setTimeout(() => { feedbackDiv.style.display = "none"; }, 5000);
+          }
+        });
+      }
+    }
+
+    // Re-attach any dynamic data-page links inside new content (like hero buttons)
+    document.querySelectorAll('[data-page]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        const page = el.getAttribute('data-page');
+        if (page) loadPage(page);
+      });
+    });
+  }
+
+  // Initial load and global listeners
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPage("home");
+    // global nav links
+    const allTriggers = document.querySelectorAll('.nav-links a, .footer-links a');
+    allTriggers.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const page = link.getAttribute('data-page');
+        if (page) loadPage(page);
+      });
+    });
+  });
+</script>
+</body>
+</html>
